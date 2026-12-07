@@ -7,7 +7,8 @@ permalink: 1181-afterDetachArticle
 
 ## When
 
-After detaching an article from a layout.
+After detaching an article from a layout. When several articles are detached at once, the event is broadcasted once
+for each detached article.
 
 ## Where
 
@@ -17,7 +18,7 @@ After detaching an article from a layout.
 
 | Key     | Description                                     |
 | ------- | ----------------------------------------------- |
-| Core_ID | The object id of the article that was detached. |
+| Core_ID | The object ID of the article that was detached. |
 
 ## Arguments out
 
@@ -25,8 +26,18 @@ n/a
 
 ## Notes
 
-This event is only broadcasted when using the Detach Article action, not when detaching by deleting the
-article from the layout.
+This event is broadcasted when an article is detached with:
+
+- The Detach Article action.
+- The [ManagedArticle.detach()](../ManagedArticle/Methods/detach.md) scripting method.
+
+It is not broadcasted when:
+
+- The article is detached by deleting it from the layout.
+- Frames or components are detached with [ManagedArticle.detachFrame()](../ManagedArticle/Methods/detachFrame.md),
+  [ManagedArticle.detachComponent()](../ManagedArticle/Methods/detachComponent.md) or the Detach and Delete Component
+  From Article action. The article stays linked to Studio Server in these cases.
+- The detach did not succeed.
 
 ## Examples
 
@@ -49,3 +60,5 @@ alert(msg);
 ## See also
 
 - [Scripting Events](./index.md)
+- [beforeDetachArticle](./beforeDetachArticle.md)
+- [ManagedArticle.detach()](../ManagedArticle/Methods/detach.md)
