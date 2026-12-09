@@ -2,7 +2,7 @@
 layout: chapter
 title: managedArticle
 sortid: 78
-permalink: 1170-managedArticle
+permalink: 1249-managedArticle
 ---
 
 ## Syntax

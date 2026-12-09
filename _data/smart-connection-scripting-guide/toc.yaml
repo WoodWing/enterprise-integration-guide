@@ -684,7 +684,7 @@ toc:
           layout: chapter
           path: smart-connection-scripting-guide/PageItem/Properties/managedArticle.md
           url: smart-connection-scripting-guide/PageItem/Properties/managedArticle.html
-          permalink: 1170-managedArticle
+          permalink: 1249-managedArticle
         - title: managedImage
           layout: chapter
           path: smart-connection-scripting-guide/PageItem/Properties/managedImage.md
