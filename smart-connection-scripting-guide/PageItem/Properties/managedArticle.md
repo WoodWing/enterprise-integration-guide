@@ -10,7 +10,7 @@ permalink: 1249-managedArticle
 ![]({{ site.baseurl }}{% link smart-connection-scripting-guide/images/indesign.png %}) ![]({{ site.baseurl }}{% link smart-connection-scripting-guide/images/incopy.png %}) ![]({{ site.baseurl }}{% link smart-connection-scripting-guide/images/indesignserver.png %})
 
 ```javascript
-PageItem.managedArticle;
+PageItem.managedArticle;s
 ```
 
 ### Access
