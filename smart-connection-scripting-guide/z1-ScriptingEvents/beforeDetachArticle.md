@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: beforeDetachArticle
-sortid: 133
+sortid: 134
 permalink: 1196-beforeDetachArticle
 ---
 

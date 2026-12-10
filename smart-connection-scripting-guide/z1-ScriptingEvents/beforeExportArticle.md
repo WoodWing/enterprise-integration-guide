@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: beforeExportArticle
-sortid: 134
+sortid: 135
 permalink: 1197-beforeExportArticle
 ---
 

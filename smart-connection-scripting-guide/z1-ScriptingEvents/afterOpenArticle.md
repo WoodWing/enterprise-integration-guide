@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: afterOpenArticle
-sortid: 122
+sortid: 123
 permalink: 1185-afterOpenArticle
 ---
 

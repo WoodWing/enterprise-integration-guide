@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: afterRefreshImage
-sortid: 126
+sortid: 127
 permalink: 1189-afterRefreshImage
 ---
 

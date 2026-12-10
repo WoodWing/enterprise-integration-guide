@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: beforeCreateArticle
-sortid: 129
+sortid: 130
 permalink: 1192-beforeCreateArticle
 ---
 

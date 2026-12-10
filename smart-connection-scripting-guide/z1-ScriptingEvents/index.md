@@ -156,6 +156,7 @@ The following fields are used to describe an event:
 - [afterExportArticleTemplate](./afterExportArticleTemplate.md)
 - [afterGeometryNotification](./afterGeometryNotification.md)
 - [afterLogOn](./afterLogOn.md)
+- [afterObjectOperation](./afterObjectOperation.md)
 - [afterOpenArticle](./afterOpenArticle.md)
 - [afterOpenLayout](./afterOpenLayout.md)
 - [afterPlace](./afterPlace.md)
