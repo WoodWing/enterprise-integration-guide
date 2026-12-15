@@ -3,7 +3,12 @@ layout: chapter
 title: replaceEnterpriseFile
 sortid: 106
 permalink: 1273-replaceEnterpriseFile
+deprecated: true
 ---
+
+<div class="ww-deprecated-note" markdown="1">
+{% include deprecated-icon.html %} **Deprecated:** the `replaceEnterpriseFile()` method is deprecated since Studio for InDesign 21.1.2 for InDesign 2026. Use [replaceStudioFile](./replaceStudioFile.md) instead, which behaves the same.
+</div>
 
 ## Syntax
 
@@ -25,7 +30,7 @@ The `replaceEnterpriseFile()` method does not return a value.
 
 ## Description
 
-The `replaceEnterpriseFile()` method replaces the cached file of the Studio Server layout identified by `id` with the file of the current active document. The current document is saved to the location used by the Studio Server plug-in's local file cache, effectively replacing the cached copy of the target object.
+The `replaceEnterpriseFile()` method replaces the cached file of the Studio Server layout identified by `id` with the document. See [replaceStudioFile](./replaceStudioFile.md) for a full description.
 
 The user must be logged in to Studio Server before calling this method. Throws an exception in case of an error.
 
@@ -54,4 +59,5 @@ try {
 
 ## See also
 
+- [replaceStudioFile](./replaceStudioFile.md)
 - [entWorkflow](../../Document/Properties/entWorkflow.md)

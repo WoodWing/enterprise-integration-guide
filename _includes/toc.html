@@ -10,25 +10,25 @@
 			<ul class="ww-menu">
 			{% for item2 in item1.children %}
 				{%if item2.path == page.path %}
-					<li class="ww-menu-item-selected"><a href="{{site.baseurl}}/{{ item2.permalink }}">{{ item2.title }}</a></li>
+					<li class="ww-menu-item-selected"><a href="{{site.baseurl}}/{{ item2.permalink }}">{{ item2.title }}{% if item2.deprecated %}{% include deprecated-icon.html %}{% endif %}</a></li>
 				{% else %}
-					<li class="ww-menu-item"><a href="{{site.baseurl}}/{{ item2.permalink }}">{{ item2.title }}</a></li>
+					<li class="ww-menu-item"><a href="{{site.baseurl}}/{{ item2.permalink }}">{{ item2.title }}{% if item2.deprecated %}{% include deprecated-icon.html %}{% endif %}</a></li>
 				{% endif %}
 				{% if item2.children[0] %}
 					<ul class="ww-menu">
 					{% for item3 in item2.children %}
 						{%if item3.path == page.path %}
-							<li class="ww-menu-item-selected"><a href="{{site.baseurl}}/{{ item3.permalink }}">{{ item3.title }}</a></li>
+							<li class="ww-menu-item-selected"><a href="{{site.baseurl}}/{{ item3.permalink }}">{{ item3.title }}{% if item3.deprecated %}{% include deprecated-icon.html %}{% endif %}</a></li>
 						{% else %}
-							<li class="ww-menu-item"><a href="{{site.baseurl}}/{{ item3.permalink }}">{{ item3.title }}</a></li>
+							<li class="ww-menu-item"><a href="{{site.baseurl}}/{{ item3.permalink }}">{{ item3.title }}{% if item3.deprecated %}{% include deprecated-icon.html %}{% endif %}</a></li>
 						{% endif %}
 						{% if item3.children[0] %}
 							<ul class="ww-menu">
 							{% for item4 in item3.children %}
 								{%if item4.path == page.path %}
-									<li class="ww-menu-item-selected"><a href="{{site.baseurl}}/{{ item4.permalink }}">{{ item4.title }}</a></li>
+									<li class="ww-menu-item-selected"><a href="{{site.baseurl}}/{{ item4.permalink }}">{{ item4.title }}{% if item4.deprecated %}{% include deprecated-icon.html %}{% endif %}</a></li>
 								{% else %}
-									<li class="ww-menu-item"><a href="{{site.baseurl}}/{{ item4.permalink }}">{{ item4.title }}</a></li>
+									<li class="ww-menu-item"><a href="{{site.baseurl}}/{{ item4.permalink }}">{{ item4.title }}{% if item4.deprecated %}{% include deprecated-icon.html %}{% endif %}</a></li>
 								{% endif %}
 							{% endfor %}
 							</ul>

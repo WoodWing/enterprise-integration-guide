@@ -88,6 +88,9 @@ function composeTocYamlForDirTree( $item, $indent = 0 )
 		$contents .= $indentStr . "    path: {$item['path']}" . PHP_EOL;
 		$contents .= $indentStr . "    url: {$item['url']}" . PHP_EOL;
 		$contents .= $indentStr . "    permalink: {$item['frontmatter']['permalink']}" . PHP_EOL;
+		if( isset( $item['frontmatter']['deprecated'] ) ) {
+			$contents .= $indentStr . "    deprecated: {$item['frontmatter']['deprecated']}" . PHP_EOL;
+		}
 	}
 	if( isset( $item['children'] ) ) {
 		$contents .= $indentStr . "    children:" . PHP_EOL;

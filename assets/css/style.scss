@@ -235,3 +235,27 @@ ul.ww-menu li.ww-menu-item:before {
   font-size: 1em;
   content: '○\00a0';
 }
+
+/* red warning triangle behind the title of a deprecated page */
+.ww-deprecated-icon {
+  margin-left: 0.3em;
+  vertical-align: -0.1em;
+}
+
+/* red-ish box with the deprecation message at the top of a deprecated page */
+.ww-deprecated-note {
+  background-color: #fde8e8;
+  border-left: 4px solid #d00;
+  border-radius: 3px;
+  padding: 0.75em 1em;
+  margin: 0 0 1.5em 0;
+}
+
+.ww-deprecated-note p {
+  margin: 0;
+}
+
+.ww-deprecated-note .ww-deprecated-icon {
+  margin-left: 0;
+  margin-right: 0.4em;
+}
