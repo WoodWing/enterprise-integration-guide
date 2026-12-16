@@ -7,7 +7,7 @@ permalink: 1181-afterDetachArticle
 
 ## When
 
-After detaching an article from a layout. When several articles are detached at once, the event is broadcasted once
+After detaching an article from a layout. When several articles are detached at once, the event is triggered once
 for each detached article.
 
 ## Where
@@ -26,12 +26,12 @@ n/a
 
 ## Notes
 
-This event is broadcasted when an article is detached with:
+This event is triggered when an article is detached with:
 
 - The Detach Article action.
 - The [ManagedArticle.detach()](../ManagedArticle/Methods/detach.md) scripting method.
 
-It is not broadcasted when:
+It is not triggered when:
 
 - The article is detached by deleting it from the layout.
 - Frames or components are detached with [ManagedArticle.detachFrame()](../ManagedArticle/Methods/detachFrame.md),
