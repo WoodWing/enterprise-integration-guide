@@ -7,11 +7,16 @@ permalink: 1250-afterObjectOperation
 
 ## When
 
-After an Object Operation of a layout has been handled. Object Operations are handled when a layout is opened and
-when a preview of a layout is generated. Studio for InDesign and InCopy handles an Object Operation by running the
-script with the name of the operation type, for example AutomatedPrintWorkflow.jsx. Directly after that script has
-ended successfully, the afterObjectOperation event is broadcasted. When several Object Operations are handled, the event
-is broadcasted once for each Object Operation.
+Triggered after an Object Operation on a layout has been handled successfully.
+
+Object Operations are processed when a layout is opened in InDesign or InDesign Server. This also includes opening a
+layout in read-only mode on InDesign Server to generate previews for the Print Editor.
+Studio for InDesign and InCopy handles an Object Operation by executing a script named after the operation type, such
+as AutomatedPrintWorkflow.jsx.
+Immediately after the script completes successfully, the afterObjectOperation event is triggered.
+If multiple Object Operations are processed, the event is triggered separately for each operation. If an event script
+named afterObjectOperation exists, it is executed for each successfully completed Object Operation, with the arguments
+listed below.
 
 ## Where
 
@@ -40,18 +45,18 @@ n/a
 
 ## Notes
 
-The event is not broadcasted when:
+The event is not triggered when:
 
 - There is no script for the type of the Object Operation.
 - The script for the type of the Object Operation failed, because the operation did not take place.
 - The Object Operation is skipped while generating a preview, because the frame it targets is not on one of the spreads
   in the preview.
 - The Object Operation was already handled before.
-- The layout is opened read-only.
+- The layout is opened read-only, except when it is opened to generate a preview.
 
-Object Operations are not handled in InCopy, so the event is not broadcasted there.
+Object Operations are not handled in InCopy, so the event is not triggered there.
 
-The event is also broadcasted while generating a preview. The script runs once for every Object Operation, so keep it
+The event is also triggered while generating a preview. The script runs once for every Object Operation, so keep it
 fast to prevent slowing down opening layouts and generating previews.
 
 An error in the afterObjectOperation script does not stop the handling of the next Object Operation or the opening of
